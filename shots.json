@@ -1,0 +1,25 @@
+{
+  "viewport": {
+    "width": 1280,
+    "height": 480
+  },
+  "ready": "window.__THUNDERLOOM_READY__ === true",
+  "shots": [
+    {
+      "file": "1-play.jpg",
+      "url": "/?shot=play&seed=nocturne-01"
+    },
+    {
+      "file": "2-start.jpg",
+      "url": "/?shot=start&seed=nocturne-01"
+    },
+    {
+      "file": "3-danger.jpg",
+      "url": "/?shot=danger&seed=nocturne-01"
+    },
+    {
+      "file": "4-end.jpg",
+      "url": "/?shot=end&seed=nocturne-01"
+    }
+  ]
+}

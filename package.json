@@ -1,0 +1,12 @@
+{
+  "name": "thunderloom",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Weave living storms into stained glass. An original offline arcade game.",
+  "scripts": {
+    "start": "node serve.ts",
+    "test": "node --test --test-isolation=none tests/*.test.mjs",
+    "package": "node main.ts"
+  }
+}

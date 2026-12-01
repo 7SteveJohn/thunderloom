@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080e1d">
+<meta name="description" content="Weave living storms into stained glass. A handmade, offline arcade game.">
+<title>THUNDERLOOM — weave the storm</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main aria-label="Thunderloom arcade game">
+<canvas id="loom" width="1280" height="480" tabindex="0" aria-label="Thunderloom. WASD moves, mouse aims, left click places a pin. Three pins catch creatures in a triangle. Space dashes. Enter starts."></canvas>
+<div id="accessible-status" class="sr-only" role="status" aria-live="polite"></div>
+</main>
+<script defer src="src/config.js"></script>
+<script defer src="src/random.js"></script>
+<script defer src="src/geometry.js"></script>
+<script defer src="src/world.js"></script>
+<script defer src="src/audio.js"></script>
+<script defer src="src/input.js"></script>
+<script defer src="src/render.js"></script>
+<script defer src="src/shots.js"></script>
+<script defer src="src/main.js"></script>
+</body>
+</html>
