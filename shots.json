@@ -6,12 +6,12 @@
   "ready": "window.__THUNDERLOOM_READY__ === true",
   "shots": [
     {
-      "file": "1-play.jpg",
-      "url": "/?shot=play&seed=nocturne-01"
+      "file": "1-start.jpg",
+      "url": "/?shot=start&seed=nocturne-01"
     },
     {
-      "file": "2-start.jpg",
-      "url": "/?shot=start&seed=nocturne-01"
+      "file": "2-play.jpg",
+      "url": "/?shot=play&seed=nocturne-01"
     },
     {
       "file": "3-danger.jpg",
